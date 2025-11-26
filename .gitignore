@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 
 .env
+
+compiled_output.md
+compile_dir.py

@@ -1,0 +1,513 @@
+import { Meal } from '../types';
+
+export const MEAL_DATABASE: Meal[] = [
+  // BREAKFASTS
+  {
+    id: 'b1',
+    name: 'The Warm Apple & Oat Bowl',
+    mealTime: 'breakfast',
+    description: 'Comforting, like a hug. The classic recovery breakfast.',
+    components: [
+      {
+        type: 'starch',
+        ingredient: 'Oatmeal',
+        quantity: '1oz dry',
+        redListTags: [],
+      },
+      {
+        type: 'protein',
+        ingredient: 'Eggs',
+        quantity: '2 eggs',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Apple',
+        quantity: '6oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Plenty of cinnamon and a dash of nutmeg.',
+  },
+  {
+    id: 'b2',
+    name: 'The Savory Potato Hash',
+    mealTime: 'breakfast',
+    description: 'Diner-style breakfast without the grease. Hearty and filling.',
+    components: [
+      {
+        type: 'starch',
+        ingredient: 'Potato',
+        quantity: '4oz',
+        redListTags: ['starchy_veggies'],
+      },
+      {
+        type: 'protein',
+        ingredient: 'Eggs',
+        quantity: '2 eggs',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Grapefruit',
+        quantity: '6oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Salt, pepper, and paprika on the potatoes.',
+  },
+  {
+    id: 'b3',
+    name: 'The Greek Yogurt Parfait',
+    mealTime: 'breakfast',
+    description: 'Fresh, cold, and creamy. Good for hurried mornings.',
+    components: [
+      {
+        type: 'starch',
+        ingredient: 'Dry Oats',
+        quantity: '1oz',
+        redListTags: [],
+      },
+      {
+        type: 'protein',
+        ingredient: 'Plain Greek Yogurt',
+        quantity: '8oz',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Berries',
+        quantity: '6oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'A drop of vanilla extract mixed into the yogurt.',
+  },
+  {
+    id: 'b4',
+    name: 'The "English" Breakfast',
+    mealTime: 'breakfast',
+    description: 'A proper sit-down meal.',
+    components: [
+      {
+        type: 'starch',
+        ingredient: 'Brown Rice',
+        quantity: '1oz',
+        redListTags: [],
+      },
+      {
+        type: 'protein',
+        ingredient: 'Cheddar Cheese',
+        quantity: '2oz',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Orange',
+        quantity: '6oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Cracked black pepper on the cheese and rice.',
+  },
+
+  // LUNCHES
+  {
+    id: 'l1',
+    name: 'The Bistro Tuna Plate',
+    mealTime: 'lunch',
+    description: 'Crunchy and creamy.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Canned Tuna',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Mayonnaise',
+        quantity: '1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Steamed Green Beans',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Romaine Lettuce & Cucumbers',
+        quantity: '8oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Mix tuna and mayo; serve over the salad.',
+  },
+  {
+    id: 'l2',
+    name: 'The Lemon Pepper Chicken Box',
+    mealTime: 'lunch',
+    description: 'The ultimate reliable standard. Clean and crisp.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Grilled Chicken Breast',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Olive Oil',
+        quantity: '1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Steamed Broccoli',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Mixed Greens',
+        quantity: '8oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Use fresh lemon wedges to dress the salad.',
+  },
+  {
+    id: 'l3',
+    name: 'The "Taco" Salad Bowl',
+    mealTime: 'lunch',
+    description: 'Spicy and savory. Hits that "takeout" craving safely.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Ground Turkey or Beef',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Sour Cream or Avocado',
+        quantity: '1 tbsp / 2oz',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Sautéed Zucchini',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Shredded Lettuce & Radishes',
+        quantity: '8oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Mix the hot meat with the cold lettuce for a taco sensation.',
+  },
+  {
+    id: 'l4',
+    name: 'The Smoked Salmon Platter',
+    mealTime: 'lunch',
+    description: 'Feels luxurious and expensive.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Smoked Salmon',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Cream Cheese',
+        quantity: '2 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Blanched Asparagus',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Arugula & Cherry Tomatoes',
+        quantity: '8oz',
+        redListTags: ['nightshades'],
+      },
+    ],
+    flavorNote: 'Roll the salmon around the cream cheese.',
+  },
+  {
+    id: 'l5',
+    name: 'The Hard-Boiled Cobb',
+    mealTime: 'lunch',
+    description: 'Vegetarian protein that feels substantial.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Hard Boiled Eggs',
+        quantity: '2 eggs',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Blue Cheese Dressing or Oil/Vinegar',
+        quantity: '1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Steamed Beets',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Spinach & Celery',
+        quantity: '8oz',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'The sweetness of the beets pairs perfectly with the eggs.',
+  },
+
+  // DINNERS
+  {
+    id: 'd1',
+    name: 'The Sunday Roast Chicken',
+    mealTime: 'dinner',
+    description: 'Classic, family-style comfort.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Roasted Chicken',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Butter',
+        quantity: '1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Roasted Carrots',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Iceberg Wedge',
+        quantity: '8oz',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Berries',
+        quantity: '1 cup',
+        redListTags: [],
+      },
+    ],
+  },
+  {
+    id: 'd2',
+    name: 'The Steakhouse Dinner',
+    mealTime: 'dinner',
+    description: 'Chewy, iron-rich, satisfying.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Grilled Steak',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Olive Oil',
+        quantity: '1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Sautéed Mushrooms & Onions',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Mixed Greens',
+        quantity: '8oz',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Melon',
+        quantity: '6oz',
+        redListTags: [],
+      },
+    ],
+  },
+  {
+    id: 'd3',
+    name: 'The White Fish & Spinach',
+    mealTime: 'dinner',
+    description: 'Light on the stomach, high in volume.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Cod, Tilapia, or Halibut',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Tartar Sauce or Mayo/Pickle mix',
+        quantity: '1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Sautéed Spinach',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Cucumber & Tomato Salad',
+        quantity: '8oz',
+        redListTags: ['nightshades'],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Baked Apple',
+        quantity: '1 apple',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Baked apple with cinnamon for "dessert".',
+  },
+  {
+    id: 'd4',
+    name: 'The Ginger Shrimp Stir-Fry',
+    mealTime: 'dinner',
+    description: 'Zesty and hot.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Shrimp',
+        quantity: '4oz',
+        redListTags: ['shellfish'],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Sesame Oil',
+        quantity: '1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Bok Choy or Cabbage',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Lettuce',
+        quantity: '8oz',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Pear',
+        quantity: '1 pear',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Heavy on the fresh ginger and garlic.',
+  },
+  {
+    id: 'd5',
+    name: 'The Mediterranean Omelet',
+    mealTime: 'dinner',
+    description: 'Breakfast for dinner. Quick and easy.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Eggs',
+        quantity: '2 eggs',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Black Olives',
+        quantity: '10 olives',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Sautéed Kale',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Arugula',
+        quantity: '8oz',
+        redListTags: [],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Orange',
+        quantity: '1 orange',
+        redListTags: [],
+      },
+    ],
+  },
+  {
+    id: 'd6',
+    name: 'The "Burger" Night',
+    mealTime: 'dinner',
+    description: 'American classic.',
+    components: [
+      {
+        type: 'protein',
+        ingredient: 'Ground Beef Patty',
+        quantity: '4oz',
+        redListTags: [],
+      },
+      {
+        type: 'fat',
+        ingredient: 'Swiss Cheese or Mayonnaise',
+        quantity: '1 slice / 1 tbsp',
+        redListTags: [],
+      },
+      {
+        type: 'veg',
+        ingredient: 'Roasted Cauliflower',
+        quantity: '6oz',
+        redListTags: [],
+      },
+      {
+        type: 'salad',
+        ingredient: 'Lettuce, Tomato, Onion',
+        quantity: '8oz',
+        redListTags: ['nightshades'],
+      },
+      {
+        type: 'fruit',
+        ingredient: 'Grapes',
+        quantity: '1 cup',
+        redListTags: [],
+      },
+    ],
+    flavorNote: 'Yellow mustard is "free" – use plenty.',
+  },
+];
